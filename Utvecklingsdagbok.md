@@ -23,3 +23,11 @@ Gjorde om min Adobe XD-prototyp för att ha en klar bild över hur det ska se ut
 Inget var svårt. Det tog mig bara tid att bestämma mig på hur jag ville ha det.
 ## vad ska du göra nästa gång?
 Göra hemsidan.
+
+# 9/2 - 2018
+## vad har jag gjort idag?
+Gjort min css och gjort ikoner och grid. Den börjar ta form.
+## vad har du lärt dig/vad var svårt?
+Ikoner va lite jobbigt men nu förstår jag typ. Vet inte hur jag ska göra med java-skripten.
+## vad ska du göra nästa gång?
+Javaskripten till menyn
