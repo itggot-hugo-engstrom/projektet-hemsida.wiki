@@ -31,3 +31,11 @@ Gjort min css och gjort ikoner och grid. Den börjar ta form.
 Ikoner va lite jobbigt men nu förstår jag typ. Vet inte hur jag ska göra med java-skripten.
 ## vad ska du göra nästa gång?
 Javaskripten till menyn
+
+# 16/3 - 2018
+## vad har jag gjort idag?
+Försökt implementera stasis och controller in i hemsidan.
+## vad har du lärt dig/vad var svårt?
+Det var svårt att fokusera, det var väldigt svårt att implementera stasis och få allt att funka. Jag visste inte hur det funkade och det var förvirrande.
+## vad ska du göra nästa gång?
+Fortsätta försöka implementera stasis och förhoppningsvis utveckla sidan med bilder.
