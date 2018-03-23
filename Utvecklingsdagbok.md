@@ -39,3 +39,11 @@ Försökt implementera stasis och controller in i hemsidan.
 Det var svårt att fokusera, det var väldigt svårt att implementera stasis och få allt att funka. Jag visste inte hur det funkade och det var förvirrande.
 ## vad ska du göra nästa gång?
 Fortsätta försöka implementera stasis och förhoppningsvis utveckla sidan med bilder.
+
+# 23/3 - 2018
+## vad har jag gjort idag?
+Implementerat stasis och controller samt scss i hemsidan.
+## vad har du lärt dig/vad var svårt?
+Det var svårt att förstå stasis och hur jag skulle göra för att det skulle funka. Nu vet jag hur man implementerar det samt scss.
+## vad ska du göra nästa gång?
+---
